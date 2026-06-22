@@ -1,0 +1,82 @@
+.About-Section {
+  background: #0d0d0d;
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.About-Header {
+  margin-bottom: 60px;
+}
+
+.About-Eyebrow {
+  color: #FF6B00;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.About-Title {
+  color: #ffffff;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 48px;
+  letter-spacing: 3px;
+  margin-top: 10px;
+}
+
+.About-Cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.About-Card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.About-Card:hover {
+  transform: translateY(-8px);
+}
+
+.Card-Icon {
+  width: 90px;
+  height: 90px;
+  background: #2a2a2a;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  transition: background 0.3s ease;
+}
+
+.Card-Icon svg {
+  font-size: 36px;
+  color: #FF6B00;
+}
+
+.About-Card:hover .Card-Icon {
+  background: #3a2010;
+}
+
+.About-Card h3 {
+  color: #ffffff;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 20px;
+  letter-spacing: 1px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.About-Card p {
+  color: #888;
+  font-size: 16px;
+  line-height: 1.5;
+  max-width: 220px;
+}

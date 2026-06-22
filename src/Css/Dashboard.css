@@ -1,0 +1,357 @@
+.DashboardShell {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(255, 107, 0, 0.16), transparent 30%),
+    linear-gradient(135deg, #050505, #120b08 45%, #090909);
+  color: #f5efe8;
+  padding: 28px 24px 48px;
+}
+
+.DashboardTopBar {
+  max-width: 1200px;
+  margin: 0 auto 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.DashboardTopBar h1 {
+  margin-top: 6px;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 0.08em;
+}
+
+.DashboardKicker,
+.CardKicker,
+.DashboardBadge {
+  display: inline-block;
+  color: #ff7a1a;
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.DashboardButton {
+  border: none;
+  border-radius: 999px;
+  padding: 12px 18px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.SecondaryButton {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 122, 26, 0.42);
+}
+
+.PrimaryButton {
+  background: linear-gradient(135deg, #ff7a1a, #ff9d4d);
+  color: #140b06;
+}
+
+.DashboardHero {
+  max-width: 1200px;
+  margin: 0 auto 28px;
+  border-radius: 28px;
+  border: 1px solid rgba(255, 122, 26, 0.18);
+  padding: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.25);
+}
+
+.CustomerHero {
+  background: linear-gradient(135deg, rgba(255, 122, 26, 0.12), rgba(255, 255, 255, 0.02));
+}
+
+.AdminHero {
+  background: linear-gradient(135deg, rgba(255, 90, 90, 0.12), rgba(255, 255, 255, 0.02));
+}
+
+.DashboardHero h2 {
+  margin: 10px 0 12px;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 0.05em;
+  color: #ffffff;
+}
+
+.DashboardHero p {
+  max-width: 620px;
+  color: rgba(255, 255, 255, 0.78);
+  line-height: 1.7;
+}
+
+.HeroStats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(160px, 1fr));
+  gap: 16px;
+  width: min(100%, 380px);
+}
+
+.HeroStatCard,
+.DashboardCard {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 22px;
+  padding: 24px;
+}
+
+.HeroStatCard strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 1.8rem;
+  color: #ffffff;
+}
+
+.HeroStatCard span {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.DashboardGrid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.DashboardCard h3 {
+  margin: 14px 0 10px;
+  font-size: 1.35rem;
+  color: #ffffff;
+}
+
+.DashboardCard p {
+  color: rgba(255, 255, 255, 0.76);
+  line-height: 1.7;
+}
+
+.DashboardWideCard {
+  grid-column: 1 / -1;
+}
+
+.ProfileFormGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.DashboardField {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.DashboardField span {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.DashboardField input,
+.DashboardField select {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 14px 16px;
+  background: rgba(255, 255, 255, 0.03);
+  color: #ffffff;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.DashboardField input::placeholder {
+  color: rgba(255, 255, 255, 0.38);
+}
+
+.DashboardField input:focus,
+.DashboardField select:focus {
+  border-color: rgba(255, 122, 26, 0.55);
+  box-shadow: 0 0 0 3px rgba(255, 122, 26, 0.12);
+}
+
+.DashboardField option {
+  color: #ffffff;
+  background: #111111;
+}
+
+.DashboardFormFooter {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.DashboardMessage {
+  color: #ffb57f;
+  font-size: 0.95rem;
+}
+
+.AttendanceActions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+
+.AttendanceButton {
+  background: rgba(255, 255, 255, 0.04);
+  color: #ffffff;
+  border: 1px solid rgba(255, 122, 26, 0.24);
+}
+
+.AttendanceButtonActive {
+  background: rgba(255, 122, 26, 0.18);
+  border-color: rgba(255, 122, 26, 0.7);
+}
+
+.DashboardStatRows {
+  margin-top: 18px;
+  display: grid;
+  gap: 14px;
+}
+
+.DashboardStatRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.DashboardStatRow:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.DashboardStatRow span {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.DashboardStatRow strong {
+  color: #ffffff;
+  text-align: right;
+}
+
+.ProgressWrap {
+  margin-top: 22px;
+}
+
+.ProgressTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.ProgressTop strong {
+  color: #ffffff;
+}
+
+.ProgressBar {
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.ProgressFill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ff7a1a, #ffb067);
+}
+
+.DashboardMiniStats {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(120px, 1fr));
+  gap: 12px;
+}
+
+.DashboardMiniStats div {
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 16px;
+}
+
+.DashboardMiniStats span {
+  display: block;
+  color: rgba(255, 255, 255, 0.66);
+  margin-bottom: 8px;
+  font-size: 0.85rem;
+}
+
+.DashboardMiniStats strong {
+  color: #ffffff;
+  font-size: 1.05rem;
+}
+
+.DashboardSubheading {
+  margin: 18px 0 10px;
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.DashboardList {
+  margin: 14px 0 0;
+  padding-left: 18px;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.8;
+}
+
+.DashboardList li + li {
+  margin-top: 6px;
+}
+
+@media (max-width: 880px) {
+  .DashboardHero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .HeroStats,
+  .DashboardGrid {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+
+  .ProfileFormGrid,
+  .DashboardMiniStats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .DashboardShell {
+    padding: 20px 16px 32px;
+  }
+
+  .DashboardTopBar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .DashboardHero,
+  .DashboardCard {
+    padding: 22px;
+  }
+
+  .DashboardStatRow,
+  .ProgressTop,
+  .DashboardFormFooter {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

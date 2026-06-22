@@ -1,0 +1,289 @@
+.LoginPageShell {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(255, 107, 0, 0.18), transparent 32%),
+    linear-gradient(135deg, #050505, #140d08 45%, #090909);
+  color: #f4f1ec;
+  padding: 28px 24px 48px;
+}
+
+.LoginTopBar {
+  max-width: 1240px;
+  margin: 0 auto 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.LoginBrandCopy h1 {
+  margin: 6px 0 0;
+  font-size: clamp(1.9rem, 4vw, 3rem);
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 0.08em;
+  color: #ffffff;
+}
+
+.LoginKicker {
+  display: inline-block;
+  color: #ff7a1a;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.GhostButton,
+.InlineTextButton,
+.RoleTab,
+.PrimaryLoginButton {
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.GhostButton {
+  border: 1px solid rgba(255, 122, 26, 0.45);
+  background: transparent;
+  color: #f4f1ec;
+  padding: 12px 18px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.GhostButton:hover,
+.RoleTab:hover,
+.PrimaryLoginButton:hover,
+.InlineTextButton:hover {
+  transform: translateY(-2px);
+}
+
+.LoginLayout {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(320px, 1.15fr) minmax(320px, 0.85fr);
+  gap: 28px;
+  align-items: stretch;
+}
+
+.LoginShowcase {
+  position: relative;
+  min-height: 680px;
+  border-radius: 30px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 122, 26, 0.18);
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.35);
+}
+
+.LoginShowcase img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.LoginShowcaseOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.75));
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 34px;
+}
+
+.LoginShowcaseOverlay h2 {
+  margin: 14px 0 12px;
+  max-width: 520px;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-family: 'Bebas Neue', sans-serif;
+  line-height: 1.02;
+  letter-spacing: 0.04em;
+}
+
+.LoginShowcaseOverlay p {
+  max-width: 520px;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.7;
+}
+
+.LoginHighlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.LoginHighlights span {
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 0.9rem;
+}
+
+.LoginCard {
+  background: rgba(17, 17, 17, 0.94);
+  border: 1px solid rgba(255, 122, 26, 0.2);
+  border-radius: 30px;
+  padding: 34px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.3);
+}
+
+.LoginCard h2 {
+  margin: 12px 0 10px;
+  font-size: clamp(2rem, 3vw, 3rem);
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 0.08em;
+  color: #ffffff;
+}
+
+.LoginSubtitle {
+  margin: 0 0 24px;
+  color: rgba(255, 255, 255, 0.72);
+  line-height: 1.7;
+}
+
+.RoleTabs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.RoleTab {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.03);
+  color: #f4f1ec;
+  padding: 14px 18px;
+  border-radius: 16px;
+  font-weight: 700;
+}
+
+.ActiveRoleTab {
+  background: linear-gradient(135deg, #ff7a1a, #ff4d00);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.LoginCard label {
+  margin-bottom: 8px;
+  color: #ff7a1a;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.LoginCard input {
+  width: 100%;
+  margin-bottom: 18px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid #2c2c2c;
+  background: #171717;
+  color: #ffffff;
+  outline: none;
+}
+
+.LoginCard input:focus {
+  border-color: #ff7a1a;
+  box-shadow: 0 0 0 3px rgba(255, 122, 26, 0.15);
+}
+
+.LoginMetaRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 2px 0 22px;
+}
+
+.RememberCheck {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.RememberCheck input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: #ff7a1a;
+}
+
+.InlineTextButton {
+  border: none;
+  background: transparent;
+  color: #ff7a1a;
+  font-weight: 700;
+  padding: 0;
+}
+
+.PrimaryLoginButton {
+  border: none;
+  border-radius: 16px;
+  padding: 15px 18px;
+  background: linear-gradient(135deg, #ff7a1a, #ff4d00);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}
+
+.LoginMessage {
+  margin: 18px 0 0;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(255, 122, 26, 0.08);
+  border: 1px solid rgba(255, 122, 26, 0.18);
+  color: #f7d3b7;
+  line-height: 1.6;
+}
+
+.LoginFooterLinks {
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+@media (max-width: 980px) {
+  .LoginLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .LoginShowcase {
+    min-height: 420px;
+  }
+}
+
+@media (max-width: 640px) {
+  .LoginPageShell {
+    padding: 20px 16px 32px;
+  }
+
+  .LoginTopBar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .LoginCard,
+  .LoginShowcaseOverlay {
+    padding: 24px;
+  }
+
+  .LoginMetaRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

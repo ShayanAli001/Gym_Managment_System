@@ -1,0 +1,104 @@
+.JoinUs-Section {
+  padding: 84px 40px;
+  background: #120909;
+  color: #f3f5ff;
+}
+
+.JoinUs-Header {
+  max-width: 760px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.JoinUs-Eyebrow {
+  display: inline-block;
+  color: #FF6B00;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.JoinUs-Title {
+  margin-top: 12px;
+  color: #ffffff;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 48px;
+  letter-spacing: 3px;
+}
+
+.JoinUs-Text {
+  margin-top: 18px;
+  color: #a7a7ad;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.JoinUs-Cards {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.JoinUs-Card {
+  padding: 28px 24px;
+  background: #181818;
+  border: 1px solid rgba(255, 107, 0, 0.18);
+  border-radius: 22px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+}
+
+.JoinUs-Card h3 {
+  color: #ffffff;
+  font-size: 22px;
+  margin-bottom: 14px;
+}
+
+.JoinUs-Card p {
+  color: #9b9ba2;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+.JoinUs-CTA {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.JoinUs-CTA button {
+  padding: 14px 26px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #FF6B00, #FF4D00);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+.JoinUs-CTA .Secondary-CTA {
+  background: transparent;
+  border: 2px solid #FF6B00;
+}
+
+@media (max-width: 900px) {
+  .JoinUs-Cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .JoinUs-Section {
+    padding: 60px 20px;
+  }
+
+  .JoinUs-Title {
+    font-size: 36px;
+  }
+}

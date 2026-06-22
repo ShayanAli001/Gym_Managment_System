@@ -1,0 +1,78 @@
+.Site-Footer {
+  background: #090909;
+  border-top: 1px solid rgba(255, 107, 0, 0.18);
+  padding: 56px 32px 42px;
+}
+
+.Footer-Inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.Footer-Brand {
+  max-width: 560px;
+}
+
+.Footer-Eyebrow {
+  display: inline-block;
+  color: #FF6B00;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.Footer-Brand h2 {
+  margin-top: 12px;
+  color: #ffffff;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 38px;
+  letter-spacing: 2px;
+}
+
+.Footer-Brand p {
+  margin-top: 16px;
+  color: #9ea0a8;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.Footer-Links {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 180px;
+}
+
+.Footer-Links button {
+  background: transparent;
+  border: none;
+  color: #e6e7eb;
+  font-size: 15px;
+  text-align: left;
+  cursor: pointer;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.Footer-Links button:hover {
+  color: #FF6B00;
+  transform: translateX(4px);
+}
+
+@media (max-width: 768px) {
+  .Site-Footer {
+    padding: 44px 20px 32px;
+  }
+
+  .Footer-Inner {
+    flex-direction: column;
+  }
+
+  .Footer-Brand h2 {
+    font-size: 30px;
+  }
+}

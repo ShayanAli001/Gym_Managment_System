@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+/* 
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: #0d0d0d;
+  color: #f3f5ff;
+}
+
+.Navbar {
+  padding: 16px 40px;
+  background: #111111;
+  color: #FF6B00;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 30px;
+  letter-spacing: 3px;
+  border-bottom: 3px solid #FF6B00;
+}
+
+.LSPage {
+  min-height: 100vh;
+  background: #0d0d0d;
+}
+
+.LSPageContent {
+  width: 100%;
+  max-width: 1200px;
+  margin: 36px auto 48px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 32px;
+  padding: 0 20px;
+}
+
+.LSPageContent img {
+  width: 100%;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 107, 0, 0.25);
+  box-shadow: 0 0 40px rgba(255, 107, 0, 0.08);
+}
+
+.Login {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 34px 28px;
+  background: #111111;
+  border-radius: 22px;
+  border: 1px solid rgba(255, 107, 0, 0.3);
+}
+.Login table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.Login td {
+  padding: 14px 0;
+}
+
+.Login label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #FF6B00;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.Login input[type='email'],
+.Login input[type='password'],
+.Login input[type='text'] {
+  width: 100%;
+  padding: 13px 16px;
+  border-radius: 12px;
+  border: 1px solid #2a2a2a;
+  background: #1a1a1a;
+  color: #ffffff;
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.Login input[type='email']:focus,
+.Login input[type='password']:focus,
+.Login input[type='text']:focus {
+  outline: none;
+  border-color: #FF6B00;
+  box-shadow: 0 0 0 3px rgba(255, 107, 0, 0.15);
+}
+
+.Login button {
+  width: 100%;
+  padding: 14px 0;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #FF6B00, #FF4D00);
+  color: #ffffff;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 18px;
+  letter-spacing: 3px;
+  cursor: pointer;
+}
+
+.Login button:hover {
+  opacity: 0.88;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(255, 107, 0, 0.3);
+}
+
+.Login .remember-row { padding-top: 4px; }
+
+.Login .signup-row {
+  text-align: center;
+  color: #666;
+  font-size: 15px;
+  padding-top: 14px;
+}
+
+.Login .remember {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: #777;
+  font-size: 13px;
+}
+
+.Login .remember input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: #FF6B00;
+}
+
+.Login a {
+  color: #FF6B00;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.Login a:hover { text-decoration: underline; }
+
+.LSPageContent h2{
+  justify-self: center;
+  font-size: 30px;
+  font-weight: 700;
+  color: #FF6B00;
+  letter-spacing: 2px;
+} */
